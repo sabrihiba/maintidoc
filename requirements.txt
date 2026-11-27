@@ -1,0 +1,48 @@
+# Core
+python-dotenv
+pydantic
+pydantic-settings
+numpy
+pandas
+
+# Document ingestion
+PyMuPDF
+Pillow
+pytesseract
+
+# Embeddings and retrieval
+torch
+transformers
+sentence-transformers
+qdrant-client
+rank-bm25
+
+# Database and object storage
+psycopg[binary]
+sqlalchemy
+minio
+
+# LLM and agentic orchestration
+ollama
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+langgraph
+
+# MCP
+mcp
+langchain-mcp-adapters
+
+# Backend
+fastapi
+uvicorn[standard]
+python-multipart
+httpx
+
+# Frontend
+streamlit
+
+# Testing
+pytest
+pytest-asyncio
